@@ -4,5 +4,5 @@ Adicionalmente, se generó un video explicativo  en el que se presentamos la gen
 
 Finalmente, se realizó la entrega en el repositorio, incluyendo:
 
-- aqui va el link del repo del notebok
+- https://github.com/[RowiiS/Biciosos](https://github.com/RowiiS/Biciosos)
 - aca va el link del video
